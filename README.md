@@ -1,33 +1,26 @@
-# About Me:
-- I am passionate about the back-end world
-- I am interested in collaborating on various projects, my area of knowledge is based on backend technologies and process automation (data analysis, web-scraping, databases, backend)
-- I have good foundations in web programming, but this is not my strong suit. I would like to learn to design.
-- Right now I use some technologies such as: Python, Java, Git, TypeScript and Docker.
-- Right now it is more complicated for me to center a div than to normalize a database.
+# Hi, I'm Juan Pablo 👋
 
-# 💻 Tech Stack:
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="flask logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"  />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-</div>
+**Full-stack developer & automation architect**, backend at heart. Based in Antioquia, Colombia.
+I build software and automations under [ColossonLab](https://colosson.com).
 
-###
-</div>
+## ⚙️ What I do
 
-###
+- **Process automation:** workflows with n8n, API integrations and web scraping
+- **Backend development:** APIs and data models with Ruby on Rails, Node.js/TypeScript and Python
+- **AI applications:** chat agents and RAG pipelines on top of PostgreSQL + pgvector
+- **Web and mobile:** React and React Native
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rogersx27&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+> Centering a div is still harder for me than normalizing a database.
 
+## 💻 Tech Stack
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ju4n_ugh) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@JuanPablo-tk2tu) 
+![Tech stack](https://skillicons.dev/icons?i=ruby,rails,nodejs,ts,py,react,postgres,redis,docker,linux)
 
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+## 🤝 Let's connect
+
+Open to collaborating on backend and automation projects.
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ju4n_ugh)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@JuanPablo-tk2tu)
