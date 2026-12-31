@@ -18,6 +18,10 @@ I build software and automations under [ColossonLab](https://colosson.com).
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
+## 📊 Languages
+
+![Top languages](./profile/top-langs.svg)
+
 ## 🤝 Let's connect
 
 Open to collaborating on backend and automation projects.
